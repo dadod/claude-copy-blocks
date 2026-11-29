@@ -16,4 +16,4 @@ From a shell:
 claude plugin install copy-blocks --marketplace dadod/claude-copy-blocks
 ```
 
-The repository is private: the machine needs read access to it and a git credential for github.com (`gh auth login`, then `gh auth setup-git`).
+In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `dadod/claude-copy-blocks`, then Add plugin.
