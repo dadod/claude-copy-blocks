@@ -1,0 +1,1 @@
+{ "name": "copy-blocks", "version": "0.1.0", "description": "A pane listing the code blocks from Claude's answers, each with a Copy button that copies it exactly", "types": "./types/index.d.ts" }

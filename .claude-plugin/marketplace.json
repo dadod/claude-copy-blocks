@@ -1,0 +1,5 @@
+{
+  "name": "claude-copy-blocks",
+  "owner": { "name": "dadod" },
+  "plugins": [{ "name": "copy-blocks", "source": "./" }]
+}
